@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>EasyBay</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<header>
+<img src="img/logo.png" class="logo">
+
+<div class="search">
+<input type="text" placeholder="Search for anything">
+
+<img src="img/search.png" class="icon">
+</div>
+
+<div class="right">
+<a href="#">Sign In</a>
+<img src="img/cart.png" class="icon" onclick="showCart()">
+</div>
+</header>
+
+<nav>
+<a href="#">Aeonium</a>
+<a href="#">Agave</a>
+<a href="#">Aloe</a>
+
+<a href="#">More...</a>
+</nav>
+
+<h2>Your Source for Serious Succulent Specialties</h2>
+
+<section class="main">
+
+<div class="left">
+<p>Discover succulent varieties one pot or rack at a time!</p>
+<button>
+Discover <img src="img/arrow.png">
+</button>
+</div>
+
+<img src="img/succulent1.jpg" id="plant"
+onmouseover="changeImage()"
+onmouseout="restoreImage()">
+
+<div class="right-box">
+<button>
+Soothing Aloe <img src="img/arrow.png">
+</button>
+</div>
+
+</section>
+
+
+<section class="products">
+<div>Aeonium</div>
+<div>Agave</div>
+
+<div>Cactus</div>
+<div>Evergreen</div>
+</section>
+
+
+
+
+<div class="cookies" id="cookies">
+<p>This site uses cookies</p>
+<button onclick="acceptCookies()">I Accept</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
